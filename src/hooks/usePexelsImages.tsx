@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { API_KEY } from '../config';
+import { API_KEY  } from '@env';
 
 /* ================= TYPES ================= */
 
